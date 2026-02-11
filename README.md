@@ -43,7 +43,8 @@ I am always open to discussing new research ideas and collaborations. Please fee
 **Hierarchical ensemble-based feature selection for time series prediction**  
 *Huseyin Karaca*, Aysin Tumay, Ali Taha Koc, Suleyman Serdar Kozat  
 📖 *Digital Signal Processing*, 2026  
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.dsp.2025.105528-blue)](https://doi.org/10.1016/j.dsp.2025.105528)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.dsp.2025.105528-blue)](https://doi.org/10.1016/j.dsp.2025.105528)  
+[![GitHub](https://img.shields.io/badge/GitHub-hierarchical--feature--selection-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/huseyin-karaca/hierarchical-feature-selection)
 
 ### 2025
 **A Unified Analysis of Generalization and Sample Complexity for Semi-Supervised Domain Adaptation**  
@@ -54,7 +55,8 @@ Elif Vural, *Huseyin Karaca*
 **Soft Gradient Boosting with Learnable Feature Transforms for Sequential Regression**  
 *Huseyin Karaca*, Suleyman Serdar Kozat  
 📖 *IEEE Signal Processing Letters*, 2025  
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FLSP.2025.3639345-blue)](https://doi.org/10.1109/LSP.2025.3639345)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FLSP.2025.3639345-blue)](https://doi.org/10.1109/LSP.2025.3639345)  
+[![GitHub](https://img.shields.io/badge/GitHub-bsdtq-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/huseyin-karaca/bsdtq)
 
 ### 2024
 **All-optical image denoising using a diffractive visual processor**  
