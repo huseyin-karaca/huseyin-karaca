@@ -49,7 +49,7 @@ I am always open to discussing new research ideas and collaborations. Please fee
 **A Unified Analysis of Generalization and Sample Complexity for Semi-Supervised Domain Adaptation**  
 Elif Vural, *Huseyin Karaca*  
 📄 *arXiv preprint*, 2025  
-[![DOI](https://img.shields.io/badge/arXiv-2507.22632-red)](https://doi.org/10.48550/arXiv.2507.22632)
+[![DOI](https://img.shields.io/badge/DOI-10.48550%2FarXiv.2507.22632-blue)](https://doi.org/10.48550/arXiv.2507.22632)
 
 **Soft Gradient Boosting with Learnable Feature Transforms for Sequential Regression**  
 *Huseyin Karaca*, Suleyman Serdar Kozat  
