@@ -23,7 +23,7 @@
   <em>Master's Student in Electrical and Electronics Engineering @ <a href="https://ee.bilkent.edu.tr/en/">Bilkent University</a></em>
 </p>
 <p align="center">
-  <em>R&amp;D Engineer @ <a href="https://www.turktelekom.com.tr/">Türk Telekom</a></em>
+  <em>Graduate Research Fellow @ <a href="https://www.turktelekom.com.tr/">Türk Telekom</a></em>
 </p>
 
 
