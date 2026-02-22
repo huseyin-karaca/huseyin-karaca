@@ -16,10 +16,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Signal+Processing+%7C+Statistical+Learning+Theory;Seeking+PhD+Positions+in+ML+Theory+%26+Applications" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <em>Master's Student in Electrical and Electronics Engineering @ <a href="https://ee.bilkent.edu.tr/en/">Bilkent University</a></em>
 </p>
 <p align="center">
